@@ -1,15 +1,15 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 logback = "1.6.8"
 logbackEncoder = "9.0"
 spotless = "8.12.0"
 jackson = "3.3.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 ktfmt = "0.62"
 tsm-juridisk = "56"
 jvmVersion = "25"
 jsonSchemaValidator = "3.0.9"
-mockk = "1.14.12"
+mockk = "1.14.13"
 kotest = "6.2.7"
 
 [libraries]
